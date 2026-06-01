@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contacto</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: url("imagenes/fondo.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+}
+
+.overlay {
+    background: rgba(0,0,0,0.7);
+    min-height: 100vh;
+}
+
+header {
+    background: black;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    color: #00ffff;
+}
+
+nav {
+    margin-top: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #00ffff;
+}
+
+section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.card {
+    background: white;
+    color: black;
+    padding: 20px;
+    border-radius: 15px;
+    display: inline-block;
+    width: 320px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.5);
+}
+
+img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+input, textarea {
+    width: 90%;
+    margin: 8px 0;
+    padding: 8px;
+}
+
+button {
+    background: #00ffff;
+    border: none;
+    padding: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #00cccc;
+}
+
+footer {
+    background: black;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+    font-size: 14px;
+    color: #ccc;
+}
+
+@media (max-width: 600px) {
+    .card {
+        width: 90%;
+    }
+
+    nav a {
+        display: block;
+        margin: 5px;
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="overlay">
+
+<header>
+    <h1>Contacto</h1>
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="galeria.html">Galería</a>
+        <a href="contacto.html">Contacto</a>
+    </nav>
+</header>
+
+<section>
+<div class="container">
+
+    <h2>Contáctanos</h2>
+    <p>Estamos disponibles para ayudarte con cualquier servicio o consulta.</p>
+
+    <div class="card">
+
+        <img src="imagen13.jpg">
+
+        <p>Santo Domingo</p>
+        <p>Tel: 809-000-0000</p>
+        <p>Correo: funcioncelular@gmail.com</p>
+
+        <p>Facebook: FuncionCelular</p>
+        <p>Instagram: @funcioncelular</p>
+
+        <form>
+            <input type="text" placeholder="Nombre"><br>
+            <input type="email" placeholder="Correo"><br>
+            <textarea placeholder="Mensaje"></textarea><br>
+            <button>Enviar</button>
+        </form>
+
+    </div>
+
+</div>
+</section>
+
+<footer>
+    <p>FuncionCelular - Santo Domingo</p>
+    <p>Tel: 809-000-0000 | Correo: funcioncelular@gmail.com</p>
+</footer>
+
+</div>
+
+</body>
+</html>

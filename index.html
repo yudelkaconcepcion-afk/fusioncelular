@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FuncionCelular</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: url("data:image/webp;base64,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");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+}
+
+.overlay {
+    background: rgba(0,0,0,0.7);
+    min-height: 100vh;
+}
+
+header {
+    background: black;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    color: #00ffff;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #00ffff;
+}
+
+section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.banner {
+    margin: 30px auto;
+    max-width: 900px;
+}
+
+.banner img {
+    width: 100%;
+    border-radius: 15px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.5);
+}
+
+.card {
+    background: white;
+    color: black;
+    padding: 15px;
+    margin: 15px;
+    border-radius: 15px;
+    display: inline-block;
+    width: 250px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.5);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+footer {
+    background: black;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+    font-size: 14px;
+    color: #ccc;
+}
+
+@media (max-width: 600px) {
+    .card {
+        width: 90%;
+    }
+
+    nav a {
+        display: block;
+        margin: 5px;
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="overlay">
+
+<header>
+    <h1>FuncionCelular</h1>
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="galeria.html">Galería</a>
+        <a href="contacto.html">Contacto</a>
+    </nav>
+</header>
+
+<section>
+<div class="container">
+
+    <h2>Bienvenidos a FuncionCelular</h2>
+    <p>Venta y reparación de celulares con servicio confiable y de calidad.</p>
+
+    <div class="banner">
+        <img src="imagen1.jpg">
+    </div>
+
+    <div class="card">
+        <img src="imagen2.jpg">
+        <h3>Celulares</h3>
+        <p>Equipos modernos de alta calidad.</p>
+    </div>
+
+    <div class="card">
+        <img src="imagen5.jpg">
+        <h3>Accesorios</h3>
+        <p>Audífonos, cargadores y más.</p>
+    </div>
+
+</div>
+</section>
+
+<footer>
+    <p>FuncionCelular - Santo Domingo</p>
+    <p>Tel: 809-000-0000 | Correo: funcioncelular@gmail.com</p>
+</footer>
+
+</div>
+
+</body>
+</html>

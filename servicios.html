@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Servicios</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: url("imagenes/fondo.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+}
+
+.overlay {
+    background: rgba(0,0,0,0.7);
+    min-height: 100vh;
+}
+
+header {
+    background: black;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    color: #00ffff;
+}
+
+nav {
+    margin-top: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #00ffff;
+}
+
+section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.card {
+    background: white;
+    color: black;
+    padding: 15px;
+    margin: 15px;
+    border-radius: 15px;
+    display: inline-block;
+    width: 250px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.5);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+footer {
+    background: black;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+    font-size: 14px;
+    color: #ccc;
+}
+
+@media (max-width: 600px) {
+    .card {
+        width: 90%;
+    }
+
+    nav a {
+        display: block;
+        margin: 5px;
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="overlay">
+
+<header>
+    <h1>Servicios</h1>
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="galeria.html">Galería</a>
+        <a href="contacto.html">Contacto</a>
+    </nav>
+</header>
+
+<section>
+<div class="container">
+
+    <h2>Nuestros Servicios</h2>
+    <p>Ofrecemos soluciones rápidas y confiables para tus dispositivos móviles.</p>
+
+    <div class="card">
+        <img src="imagen7.jpg">
+        <h3>Reparación</h3>
+        <p>Diagnóstico y arreglo de fallas en celulares.</p>
+    </div>
+
+    <div class="card">
+        <img src="imagen8.jpg">
+        <h3>Cambio de pantalla</h3>
+        <p>Instalación de pantallas nuevas con garantía.</p>
+    </div>
+
+    <div class="card">
+        <img src="imagen9.jpg">
+        <h3>Accesorios</h3>
+        <p>Venta de cargadores, audífonos y protectores.</p>
+    </div>
+
+</div>
+</section>
+
+<footer>
+    <p>FuncionCelular - Santo Domingo</p>
+    <p>Tel: 809-000-0000 | Correo: funcioncelular@gmail.com</p>
+</footer>
+
+</div>
+
+</body>
+</html>
